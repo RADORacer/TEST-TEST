@@ -1,0 +1,5 @@
+{
+  "name": "Quiz Manager for Sellers",
+  "description": "A platform for company sellers to take knowledge tests and admins to manage quizzes with various question types, timers, and randomized question pools.",
+  "requestFramePermissions": []
+}
